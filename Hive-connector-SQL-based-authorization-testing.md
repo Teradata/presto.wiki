@@ -22,7 +22,7 @@ hive.security=sql-standard
 4. Login to Presto with presto-cli as an admin user, for example as `hive`
 
 ```
-# presto-cli/target/presto-cli-0.169-t-SNAPSHOT-executable.jar --user hive
+# presto-cli/target/presto-cli-0.169-t-executable.jar --user hive
 ```
 
 5. Create and switch to default schema in Hive
