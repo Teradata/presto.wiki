@@ -1,6 +1,6 @@
 In order to test SQL based authorization manually it should be either enabled on a real hive metastore, or the embedded file based hive metastore can be used.
 
-For this guide the second approach has been chose due to it's simplicity.
+For this guide the second approach has been chosen due to it's simplicity.
 
 1. Create temporary directory
 
