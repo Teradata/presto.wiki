@@ -28,6 +28,7 @@ hive.security=sql-standard
 5. Create and switch to default schema in Hive
 
 ```
+presto> SET ROLE admin;
 presto> CREATE SCHEMA hive.default;
 presto> USE hive.default;
 ```
